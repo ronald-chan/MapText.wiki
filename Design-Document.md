@@ -18,8 +18,10 @@ Holds the information regarding the user, such as locations and other relevant i
 
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+
+### LocationTableViewCell
+Contains a label for title, a label for the coordinates, and a switch to turn on and off the notification status
+
 ## Controllers
 
 ### LocationTableViewController
@@ -36,15 +38,20 @@ Used to add or edit location
 
 
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+
+### Firebase helper
+Provide functionality to reduce redundancies in reading and writing to firebase database.
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- Design UI
+- Connect to firebase
+- Connect UI
+- Save user locations
+- Retrieve user locations
+- Get user current location
+- Text number receiving 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
@@ -59,4 +66,3 @@ Used to add or edit location
 - task 2
 - task 3
 - [...]
-
