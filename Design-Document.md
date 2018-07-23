@@ -10,10 +10,10 @@ A user opens the app and sees a list with a single location, titled sample locat
 # Technical
 ## Models
 
-- Location(? Name may change)
+### Location(? Name may change)
 Holds the CLLocation that represents a particular destination for the user, the name that the user assigns, the description about the location, the message and the numbers to text upon arrival
 
-- User
+### User
 Holds the information regarding the user, such as locations and other relevant info
 
 ​
@@ -22,15 +22,15 @@ Holds the information regarding the user, such as locations and other relevant i
 ​
 ## Controllers
 
-- LocationTableViewController
+### LocationTableViewController
 Displays each location set to text numbers, contains in each cell the name of the location set by users, and a switch to easily turn it on or off.
 Clicking on a location segues into LocationDetailViewController
 ​
-- LocationDetailViewController
+### LocationDetailViewController
 Displays details about a location, which may include notes, the title set by the user, and the numbers that are set to be text upon arrival at this location
 Edit button will segue into EditLocationViewController, in which additional information can be added
 
-- EditLocationViewController
+###  EditLocationViewController
 Allows editing of a selected location, by adding or removing certain numbers, details, or changing descriptions
 Used to add or edit location
 
@@ -60,17 +60,3 @@ Used to add or edit location
 - task 3
 - [...]
 
-
-LocationTableViewController
-Displays each location set to text numbers, contains in each cell the name of the location set by users, and a switch to easily turn it on or off.
-Clicking on a location segues into LocationDetailViewController
-LocationDetailViewController
-Displays details about a location, which may include notes, the title set by the user, and the numbers that are set to be text upon arrival at this location
-Edit button will segue into EditLocationViewController, in which additional information can be added
-EditLocationViewController
-Allows editing of a selected location, by adding or removing certain numbers, details, or changing descriptions
-Used to add or edit location
-Location(? Name may change)
-Holds the CLLocation that represents a particular destination for the user, the name that the user assigns, the description about the location, the message and the numbers to text upon arrival
-User
-Holds the information regarding the user, such as locations and other relevant info
