@@ -39,14 +39,13 @@ Used to add or edit location
 
 ## Other
 
-### Firebase helper
-Provide functionality to reduce redundancies in reading and writing to firebase database.
+### CoreData helper
+Saves the user's inputted location, to prevent the need to reopen each time. Beneficial over firebase because it is unnecessary to upload set locations, and localizes the user's data. 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
 - Design UI
-- Connect to firebase
 - Connect UI
 - Save user locations
 - Retrieve user locations
@@ -55,14 +54,10 @@ Provide functionality to reduce redundancies in reading and writing to firebase 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
+- Add map to visualize locations
+- Add directory of numbers
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+- Colorize nice
+- Animate transitions
