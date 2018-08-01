@@ -10,8 +10,8 @@ A user opens the app and sees a list with a single location, titled sample locat
 # Technical
 ## Models
 
-### Location(? Name may change)
-Holds the CLLocation that represents a particular destination for the user, the name that the user assigns, the description about the location, the message and the numbers to text upon arrival
+### NotificationLocation(? Name may change)
+Holds the coordinates and details that represents a particular destination for the user, the name that the user assigns, the description about the location, the message and the numbers to text upon arrival
 
 ### User
 Holds the information regarding the user, such as locations and other relevant info
@@ -39,8 +39,8 @@ Used to add or edit location
 
 ## Other
 
-### CoreData helper
-Saves the user's inputted location, to prevent the need to reopen each time. Beneficial over firebase because it is unnecessary to upload set locations, and localizes the user's data. 
+### Firebase helper
+Saves the user's inputted location and combines email login to allow transfer of accounts between devices and prevent the need to reenter locations.
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
@@ -54,8 +54,9 @@ Saves the user's inputted location, to prevent the need to reopen each time. Ben
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- Add map to visualize locations
-- Add directory of numbers
+- Add firebase to have data saved through device transfer
+- Add functionality to enter address rather than coordinates
+- Prevent faulty input by checking user input
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
